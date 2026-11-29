@@ -6,7 +6,7 @@
   viewer.className = 'lightbox';
   viewer.setAttribute('aria-label', 'Photo viewer');
   viewer.innerHTML =
-    '<div class="viewer-bar"><span>Community photos</span><button type="button" class="viewer-close" autofocus>Close</button></div>' +
+    '<div class="viewer-bar"><span class="viewer-title">Community photos</span><button type="button" class="viewer-close" autofocus>Close</button></div>' +
     '<img alt="">' +
     '<div class="viewer-bar"><p role="status"></p><div class="viewer-controls">' +
     '<button type="button" class="viewer-prev">Previous</button><button type="button" class="viewer-next">Next</button></div></div>';
@@ -31,6 +31,8 @@
     if (!link || event.metaKey || event.ctrlKey || event.altKey || event.shiftKey) return;
     event.preventDefault();
     trigger = link;
+    const series = link.closest('.photo-series');
+    viewer.querySelector('.viewer-title').textContent = series ? series.querySelector('h2').textContent : 'Community photos';
     const group = link.closest('.grid');
     photos = group ? Array.from(group.querySelectorAll(photoLink)) : [link];
     controls.hidden = photos.length < 2;
