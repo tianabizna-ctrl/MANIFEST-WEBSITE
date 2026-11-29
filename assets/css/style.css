@@ -176,7 +176,8 @@ ul.facts li b{color:var(--navy);font-weight:600}
 }
 @media (max-width:420px){
   .home-kicker{font-size:.68rem;letter-spacing:.11em}
-  .home-intro .btn{padding-inline:13px}
+  .home-intro h1{font-size:clamp(2.8rem,13vw,3.4rem)}
+  .home-intro .btn{padding-inline:14px;font-size:.9rem;letter-spacing:0;text-transform:none}
   .hero-story figcaption{padding:9px 14px;line-height:1.35}
   .hero-story a{min-height:44px}
   .nav-row{gap:7px}
@@ -328,8 +329,8 @@ a[data-lb]:focus-visible img{outline:3px solid var(--gold);outline-offset:-4px}
   .tiles{grid-template-columns:1fr 1fr}
   .tile{height:170px}
   .tile-label{right:16px;bottom:18px;left:16px;font-size:1.4rem}
-  .photo-row{grid-template-columns:1fr}
-  .photo-row img{height:240px}
+  .photo-row{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+  .photo-row img{aspect-ratio:4/3;height:auto}
   .quote-band{padding:72px 0}
   .stats .wrap{grid-template-columns:1fr 1fr;gap:25px 12px}
   .stats .lbl{font-size:.8rem}
@@ -347,6 +348,7 @@ a[data-lb]:focus-visible img{outline:3px solid var(--gold);outline-offset:-4px}
 }
 
 @media (max-width:380px){
+  .brand-name{display:none}
   .stats .wrap{grid-template-columns:1fr}
   .grid{grid-template-columns:1fr}
 }
