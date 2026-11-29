@@ -1,0 +1,123 @@
+/* MANIFEST photo journal */
+.gallery-page {
+  --journal-paper: #f7f3e9;
+  --journal-ink: #173830;
+  --journal-rust: #96482e;
+  --journal-muted: #55655a;
+  --journal-line: #cccbbd;
+}
+.gallery-page main { background: var(--journal-paper); color: var(--journal-ink); }
+.gallery-page main :is(h1, h2, .album-cover h3) {
+  color: var(--journal-ink);
+  font-family: Georgia, 'Times New Roman', serif;
+  font-weight: 400;
+  letter-spacing: -.045em;
+}
+.journal-imprint, .library-heading, .album-footer, .photo-series > header {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 12px 24px;
+  flex-wrap: wrap;
+}
+.journal-label, .journal-imprint, .feature-caption small {
+  font-size: .73rem;
+  font-weight: 600;
+  letter-spacing: .13em;
+  line-height: 1.4;
+  text-transform: uppercase;
+}
+.journal-label { margin: 0 0 8px; color: var(--journal-rust); }
+.journal-masthead { padding-block: clamp(28px, 5vw, 62px) clamp(36px, 5vw, 70px); }
+.journal-imprint { padding-block: 0 12px; border-bottom: 1px solid var(--journal-ink); }
+.journal-imprint b { margin-inline: 6px; color: var(--journal-rust); }
+.journal-intro {
+  display: grid;
+  grid-template-columns: minmax(0, 1.55fr) minmax(240px, .75fr);
+  align-items: end;
+  gap: 36px;
+  padding-block: clamp(24px, 4vw, 55px);
+}
+.journal-intro h1 { margin: 0; font-size: clamp(3.5rem, 6.8vw, 6.5rem); line-height: .98; }
+.journal-intro h1 em { display: block; color: var(--journal-rust); }
+.journal-intro p, .album-intro > p:last-child { max-width: 61ch; margin: 0; color: var(--journal-muted); font-size: 1.075rem; line-height: 1.55; }
+.journal-link { display: inline-flex; align-items: center; gap: 9px; min-height: 44px; color: var(--journal-ink); font-weight: 600; text-decoration-thickness: 1px; text-underline-offset: 4px; }
+.journal-link:hover { color: var(--journal-rust); }
+.journal-intro .journal-link { margin-top: 7px; }
+.journal-features { display: grid; grid-template-columns: 1.5fr 1fr 1fr; gap: 12px; }
+.journal-feature { position: relative; isolation: isolate; display: flex; align-items: flex-end; min-height: clamp(225px, 25vw, 355px); overflow: hidden; background: var(--journal-ink); text-decoration: none; }
+.journal-feature img, .journal-feature::after { position: absolute; inset: 0; width: 100%; height: 100%; }
+.journal-feature img { z-index: -2; object-fit: cover; transition: transform .35s ease; }
+.journal-feature::after { content: ''; z-index: -1; background: linear-gradient(transparent 28%, rgba(9, 29, 24, .95)); }
+.feature-caption { padding: clamp(14px, 2vw, 26px); color: white; }
+.feature-caption small { display: block; margin-bottom: 6px; color: #f6e4be; }
+.feature-caption strong { font: 400 clamp(1.45rem, 2.6vw, 2.55rem)/1.05 Georgia, serif; }
+.feature-arrow { position: absolute; top: 12px; right: 12px; width: 32px; height: 32px; display: grid; place-content: center; border-radius: 50%; background: var(--journal-paper); color: var(--journal-ink); }
+.journal-feature:hover img, .album-cover:hover img { transform: scale(1.035); }
+.album-library { padding-block: clamp(40px, 6vw, 80px); border-top: 1px solid var(--journal-line); background: var(--paper); }
+.library-heading { margin-bottom: 22px; }
+.library-heading h2, .album-intro h2 { margin: 0; font-size: clamp(2.35rem, 4.5vw, 4.6rem); line-height: 1.06; }
+.library-heading p, .album-result, .photo-series > header span { margin: 0; color: var(--journal-muted); font-size: .92rem; }
+.album-filters { display: flex; align-items: center; flex-wrap: wrap; gap: 8px; margin-bottom: 26px; }
+.album-filters[hidden] { display: none; }
+.album-filters button { min-height: 44px; padding: 7px 16px; border: 1px solid var(--journal-line); border-radius: 24px; background: transparent; color: var(--journal-ink); cursor: pointer; }
+.album-filters button:hover { border-color: var(--journal-ink); }
+.album-filters button[aria-pressed="true"] { border-color: var(--journal-ink); background: var(--journal-ink); color: white; }
+.album-result { margin-left: auto; }
+.album-shelf { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 32px 22px; margin: 0; padding: 0; list-style: none; }
+.album-cover { display: block; height: 100%; color: var(--journal-ink); text-decoration: none; border-bottom: 1px solid var(--journal-line); }
+.album-cover:hover { border-color: var(--journal-rust); }
+.cover-image { position: relative; overflow: hidden; background: #e1e0d5; }
+.cover-image img { display: block; width: 100%; aspect-ratio: 16/10; object-fit: cover; transition: transform .35s ease; }
+.cover-image > span { position: absolute; left: 10px; bottom: 10px; padding: 2px 8px; background: var(--journal-paper); font-size: .78rem; font-variant-numeric: tabular-nums; }
+.cover-copy { padding: 15px 0; }
+.cover-copy h3 { margin: 0 0 10px; font-size: clamp(1.45rem, 2.45vw, 2.05rem); }
+.cover-count { display: flex; justify-content: space-between; align-items: center; margin: 0; color: var(--journal-muted); font-size: .92rem; }
+.cover-count span { color: var(--journal-ink); font-size: 1.2rem; }
+
+/* Each album is an ordinary fragment link; browsing works without JavaScript. */
+@supports selector(:has(:target)) {
+  .journal-album:not(:target):not(:has(:target)),
+  .gallery-page main:has(.journal-album:target, .journal-album :target) .journal-front { display: none; }
+}
+.journal-album { padding-block: 24px clamp(40px, 6vw, 76px); }
+.album-intro { margin-top: 14px; padding-block: clamp(24px, 4vw, 50px); border-top: 1px solid var(--journal-ink); }
+.album-intro h2 { max-width: 25ch; margin-bottom: 16px; }
+.series-index { display: flex; flex-wrap: wrap; gap: 6px 18px; border-block: 1px solid var(--journal-line); padding: 8px 0; }
+.series-index a { display: inline-flex; align-items: center; min-height: 44px; color: var(--journal-ink); text-underline-offset: 3px; }
+.photo-series { margin-top: clamp(28px, 4vw, 48px); }
+.photo-series > header { align-items: end; margin-bottom: 14px; }
+.photo-series h3 { max-width: 47ch; margin: 0; color: var(--journal-ink); font-size: clamp(1.2rem, 2.2vw, 1.7rem); }
+.photo-series .grid { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; margin: 0; }
+.photo-series .ph { border-radius: 3px; box-shadow: none; }
+.photo-series .ph:only-child { grid-column: span 2; }
+.album-footer { align-items: center; margin-top: 36px; padding-top: 12px; border-top: 1px solid var(--journal-ink); }
+@media (max-width: 800px) {
+  .journal-intro { grid-template-columns: 1.1fr 1fr; gap: 22px; }
+  .album-shelf, .photo-series .grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .journal-features { grid-template-columns: 1.3fr 1fr 1fr; gap: 8px; }
+  .journal-feature { min-height: 210px; }
+}
+@media (max-width: 620px) {
+  .journal-intro { grid-template-columns: 1fr; gap: 16px; }
+  .journal-intro h1 { font-size: clamp(2.65rem, 11vw, 4.2rem); }
+  .journal-intro h1 em { display: inline; }
+  .journal-features { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .journal-feature { min-height: 156px; }
+  .journal-feature:first-child { grid-column: 1 / -1; min-height: 215px; }
+  .feature-caption small { font-size: .62rem; letter-spacing: .07em; }
+  .feature-caption strong { font-size: 1.4rem; }
+  .feature-arrow { top: 8px; right: 8px; width: 26px; height: 26px; }
+  .album-result { flex-basis: 100%; margin: 3px 0 0; }
+  .album-shelf { gap: 22px 14px; }
+  .photo-series .grid { gap: 8px; }
+}
+@media (max-width: 440px) {
+  .album-shelf { grid-template-columns: minmax(0, 1fr); }
+  .album-filters button { padding-inline: 12px; }
+  .journal-imprint { font-size: .65rem; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .journal-feature img, .album-cover img { transition: none; }
+  .journal-feature:hover img, .album-cover:hover img { transform: none; }
+}
