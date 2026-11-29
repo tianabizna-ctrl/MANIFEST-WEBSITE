@@ -1,69 +1,38 @@
 (function () {
-  var nav = document.querySelector('.main-nav');
-  if (!nav) return;
+  const header = document.querySelector('.site-header');
+  const button = header.querySelector('.menu-toggle');
+  const nav = header.querySelector('.main-nav');
+  const ministries = nav.querySelector('.nav-group');
+  const summary = ministries.querySelector('summary');
+  const mobile = window.matchMedia('(max-width: 900px)');
 
-  // "More" control at the right end of the row
-  var wrap = document.createElement('div');
-  wrap.className = 'more-wrap';
-  wrap.hidden = true;
-  wrap.innerHTML =
-    '<button type="button" class="more-btn" aria-expanded="false">More <span class="chev" aria-hidden="true"></span></button>' +
-    '<div class="more-menu"></div>';
-  nav.appendChild(wrap);
-  var btn = wrap.querySelector('.more-btn');
-  var menu = wrap.querySelector('.more-menu');
-  var items = Array.prototype.slice.call(nav.querySelectorAll(':scope > a, :scope > .nav-group'));
-
-  function setOpen(open) {
-    wrap.classList.toggle('open', open);
-    btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+  function closeMenu() {
+    button.setAttribute('aria-expanded', 'false');
+    ministries.open = false;
   }
 
-  // Put every item back in the row, in its original order
-  function restore() {
-    items.forEach(function (a) { nav.insertBefore(a, wrap); });
-    wrap.hidden = true;
-    setOpen(false);
-  }
-
-  function layout() {
-    restore();
-    if (window.matchMedia('(max-width: 900px)').matches) return; // mobile uses the menu button
-    var gap = parseFloat(getComputedStyle(nav).columnGap) || 0;
-    var limit = nav.clientWidth;
-
-    var total = 0;
-    items.forEach(function (a, i) { total += a.offsetWidth + (i ? gap : 0); });
-    if (total <= limit) return; // everything fits on one line
-
-    wrap.hidden = false;
-    var moreW = wrap.offsetWidth;
-    var used = 0, keep = 0;
-    for (var i = 0; i < items.length; i++) {
-      var w = items[i].offsetWidth + (i ? gap : 0);
-      if (used + w + gap + moreW > limit) break;
-      used += w;
-      keep++;
+  button.addEventListener('click', function () {
+    if (button.getAttribute('aria-expanded') === 'true') closeMenu();
+    else button.setAttribute('aria-expanded', 'true');
+  });
+  document.addEventListener('click', function (event) {
+    if (!header.contains(event.target) || event.target.closest('a')) closeMenu();
+    else if (!ministries.contains(event.target)) ministries.open = false;
+  });
+  document.addEventListener('focusin', function (event) {
+    if (!header.contains(event.target)) closeMenu();
+    else if (!ministries.contains(event.target)) ministries.open = false;
+  });
+  header.addEventListener('keydown', function (event) {
+    if (event.key !== 'Escape') return;
+    if (ministries.open) {
+      ministries.open = false;
+      summary.focus();
+    } else if (button.getAttribute('aria-expanded') === 'true') {
+      closeMenu();
+      button.focus();
     }
-    items.slice(keep).forEach(function (a) { menu.appendChild(a); });
-  }
-
-  btn.addEventListener('click', function (e) {
-    e.stopPropagation();
-    setOpen(!wrap.classList.contains('open'));
   });
-  document.addEventListener('click', function (e) {
-    if (!wrap.contains(e.target)) setOpen(false);
-  });
-  document.addEventListener('keydown', function (e) {
-    if (e.key === 'Escape') setOpen(false);
-  });
-
-  var timer;
-  window.addEventListener('resize', function () {
-    clearTimeout(timer);
-    timer = setTimeout(layout, 120);
-  });
-  window.addEventListener('load', layout);
-  layout();
+  mobile.addEventListener('change', closeMenu);
+  header.setAttribute('data-menu-ready', '');
 })();
