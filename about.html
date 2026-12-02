@@ -25,16 +25,35 @@
 </head>
 <body class="about-page">
 
+<a class="skip-link" href="#main-content">Skip to content</a>
 <header class="site-header">
   <div class="wrap nav-row">
-    <a class="brand" href="index.html"><img src="assets/img/logo.png" alt="MANIFEST Organisation Madagascar"></a>
-    <input type="checkbox" id="nav-toggle" class="nav-toggle" aria-label="Open menu">
-    <label for="nav-toggle" class="burger" aria-hidden="true"><span></span></label>
-    <nav class="main-nav"><a href="index.html">Home</a><a href="about.html" class="active">About</a><a href="programmes.html">Programmes</a><div class="nav-group"><button type="button" class="nav-parent" aria-haspopup="true">Ministries <span class="chev" aria-hidden="true"></span></button><div class="nav-sub"><div class="nav-box"><a href="index.html#loc-mahambo">MANIFEST Mahambo</a><a href="index.html#loc-antananarivo">MANIFEST Antananarivo</a><a href="index.html#loc-belobaka">MANIFEST Belobaka</a><a href="nid-de-lespoir.html">Nid de l’Espoir</a></div></div></div><a href="events.html">Events</a><a href="gallery.html">Gallery</a></nav>
+    <a class="brand" href="index.html" aria-label="MANIFEST Madagascar home">
+      <img src="assets/img/logo.png" alt="">
+      <span class="brand-name">MANIFEST<small>Madagascar</small></span>
+    </a>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav">Menu</button>
+    <nav class="main-nav" id="primary-nav" aria-label="Main navigation">
+      <a href="index.html">Home</a>
+      <a href="about.html" class="active" aria-current="page">About</a>
+      <a href="programmes.html">Programmes</a>
+      <details class="nav-group">
+        <summary class="nav-parent">Ministries <span class="chev" aria-hidden="true"></span></summary>
+        <div class="nav-sub nav-box">
+          <a href="index.html#loc-mahambo">MANIFEST Mahambo</a>
+          <a href="index.html#loc-antananarivo">MANIFEST Antananarivo</a>
+          <a href="index.html#loc-belobaka">MANIFEST Belobaka</a>
+          <a href="nid-de-lespoir.html">Nid de l’Espoir</a>
+        </div>
+      </details>
+      <a href="events.html">Events</a>
+      <a href="gallery.html">Gallery</a>
+      <a href="get-involved.html">Get involved</a>
+    </nav>
     <a class="btn btn-gold nav-cta" href="get-involved.html#donate">Donate</a>
   </div>
 </header>
-<main>
+<main id="main-content" tabindex="-1">
 
 <section class="meaning-hero">
   <div class="wrap meaning-layout">
@@ -189,10 +208,10 @@
     <h2>Four pillars</h2>
     <p class="blurb">We serve people holistically and provide an educational and empowering environment in four areas.</p>
     <div class="cards cards-4">
-      <article class="card"><img src="assets/img/photos/bible-02.jpg" alt="Bible distribution in Belobaka and Mandrosoarivo" loading="lazy"><div class="body"><h3>Fostering Faith</h3><p>Cultivating a hunger for God in children and youth, nurturing spiritual growth and teaching them to live according to His Word.</p></div></article>
-      <article class="card"><img src="assets/img/photos/identity-02.jpg" alt="Identity and teaching sessions at Campus Mitsinjo" loading="lazy"><div class="body"><h3>Discovering Purpose</h3><p>Developing their awareness of their unique gifts, abilities and identity in Christ as they grow.</p></div></article>
-      <article class="card"><img src="assets/img/photos/smf_mahambo_lit-01.jpg" alt="SMF literacy class in Mahambo" loading="lazy"><div class="body"><h3>Equipping for Life</h3><p>Providing practical education, skills and opportunities to grow up with dignity and responsibility.</p></div></article>
-      <article class="card"><img src="assets/img/photos/pillar-leaders.jpg" alt="MANIFEST English graduation 2020" loading="lazy"><div class="body"><h3>Developing Leaders</h3><p>Training them to act as Kingdom ambassadors who exercise their full potential to bring positive impact and transformation to their families and communities.</p></div></article>
+      <article class="card" id="pillar-faith"><img src="assets/img/photos/bible-02.jpg" alt="Bible distribution in Belobaka and Mandrosoarivo" loading="lazy"><div class="body"><h3>Fostering Faith</h3><p>Cultivating a hunger for God in children and youth, nurturing spiritual growth and teaching them to live according to His Word.</p></div></article>
+      <article class="card" id="pillar-purpose"><img src="assets/img/photos/identity-02.jpg" alt="Identity and teaching sessions at Campus Mitsinjo" loading="lazy"><div class="body"><h3>Discovering Purpose</h3><p>Developing their awareness of their unique gifts, abilities and identity in Christ as they grow.</p></div></article>
+      <article class="card" id="pillar-life"><img src="assets/img/photos/smf_mahambo_lit-01.jpg" alt="SMF literacy class in Mahambo" loading="lazy"><div class="body"><h3>Equipping for Life</h3><p>Providing practical education, skills and opportunities to grow up with dignity and responsibility.</p></div></article>
+      <article class="card" id="pillar-leaders"><img src="assets/img/photos/pillar-leaders.jpg" alt="MANIFEST English graduation 2020" loading="lazy"><div class="body"><h3>Developing Leaders</h3><p>Training them to act as Kingdom ambassadors who exercise their full potential to bring positive impact and transformation to their families and communities.</p></div></article>
     </div>
   </div>
 </section>
@@ -247,10 +266,10 @@
 
 <footer class="site-footer">
   <div class="wrap foot-top">
-    <div class="newsletter">
-      <h3>Get our newsletter</h3>
-      <p>Stories from our classes, graduations and communities in Madagascar.</p>
-      <a class="btn btn-gold" href="get-involved.html#contact">Subscribe</a>
+    <div>
+      <h3>Community stories</h3>
+      <p>Meet the learners and teams behind our classes and graduations.</p>
+      <a class="btn btn-gold" href="events.html">Explore our stories</a>
     </div>
     <div class="next-step">
       <h3>Ready to take the next step?</h3>
@@ -276,8 +295,8 @@
     </div>
     <div>
       <h4>Support</h4>
-      <a href="get-involved.html">Pray and give</a>
-      <a href="get-involved.html">Volunteer</a>
+      <a href="get-involved.html#donate">Give to MANIFEST</a>
+      <a href="get-involved.html#contact">Volunteer</a>
       <a href="get-involved.html#contact">Contact</a>
     </div>
   </div>
