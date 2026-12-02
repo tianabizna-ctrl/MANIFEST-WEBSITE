@@ -1,41 +1,75 @@
 (function () {
-  var box = document.createElement('div');
-  box.className = 'lightbox';
-  box.setAttribute('role', 'dialog');
-  box.innerHTML = '<button type="button" aria-label="Close">&times;</button><img alt="">';
-  document.body.appendChild(box);
-  var img = box.querySelector('img');
+  const photoLink = 'a[data-lb]';
+  if (!document.querySelector(photoLink) || typeof HTMLDialogElement === 'undefined') return;
 
-  function close() { box.classList.remove('open'); }
+  const viewer = document.createElement('dialog');
+  viewer.className = 'lightbox';
+  viewer.setAttribute('aria-label', 'Photo viewer');
+  viewer.innerHTML =
+    '<div class="viewer-bar"><span class="viewer-title">Community photos</span><button type="button" class="viewer-close" autofocus>Close</button></div>' +
+    '<img alt="">' +
+    '<div class="viewer-bar"><p role="status"></p><div class="viewer-controls">' +
+    '<button type="button" class="viewer-prev">Previous</button><button type="button" class="viewer-next">Next</button></div></div>';
+  document.body.appendChild(viewer);
+  const image = viewer.querySelector('img');
+  const status = viewer.querySelector('[role="status"]');
+  const controls = viewer.querySelector('.viewer-controls');
+  let photos = [];
+  let index = 0;
+  let trigger;
 
-  box.addEventListener('click', function (e) {
-    if (e.target !== img) close();
+  function showPhoto(position) {
+    index = (position + photos.length) % photos.length;
+    const link = photos[index];
+    image.alt = link.querySelector('img').alt;
+    image.src = link.href;
+    status.textContent = 'Photo ' + (index + 1) + ' of ' + photos.length;
+  }
+
+  document.addEventListener('click', function (event) {
+    const link = event.target.closest(photoLink);
+    if (!link || event.metaKey || event.ctrlKey || event.altKey || event.shiftKey) return;
+    event.preventDefault();
+    trigger = link;
+    const series = link.closest('.photo-series');
+    viewer.querySelector('.viewer-title').textContent = series ? series.querySelector('h2').textContent : 'Community photos';
+    const group = link.closest('.grid');
+    photos = group ? Array.from(group.querySelectorAll(photoLink)) : [link];
+    controls.hidden = photos.length < 2;
+    showPhoto(photos.indexOf(link));
+    viewer.showModal();
   });
-  document.addEventListener('keydown', function (e) {
-    if (e.key === 'Escape') close();
+  viewer.querySelector('.viewer-prev').addEventListener('click', () => showPhoto(index - 1));
+  viewer.querySelector('.viewer-next').addEventListener('click', () => showPhoto(index + 1));
+  viewer.querySelector('.viewer-close').addEventListener('click', () => viewer.close());
+  viewer.addEventListener('keydown', function (event) {
+    if (event.key === 'ArrowLeft' || event.key === 'ArrowRight') {
+      event.preventDefault();
+      showPhoto(index + (event.key === 'ArrowLeft' ? -1 : 1));
+    }
   });
-  document.querySelectorAll('a[data-lb]').forEach(function (a) {
-    a.addEventListener('click', function (e) {
-      e.preventDefault();
-      var thumb = a.querySelector('img');
-      img.src = a.getAttribute('href');
-      img.alt = thumb ? thumb.alt : '';
-      box.classList.add('open');
-    });
+  viewer.addEventListener('click', function (event) {
+    if (event.target !== viewer) return;
+    const bounds = viewer.getBoundingClientRect();
+    if (event.clientX < bounds.left || event.clientX > bounds.right ||
+        event.clientY < bounds.top || event.clientY > bounds.bottom) viewer.close();
   });
+  viewer.addEventListener('close', () => trigger.focus({ preventScroll: true }));
 })();
 
-/* Open a location block when its header pill (or any #loc-… link) is used */
+/* Preserve links into ministry albums, including a repeated visit to a closed album. */
 (function () {
-  function openFromHash() {
-    var id = window.location.hash.slice(1);
-    if (!id) return;
-    var el = document.getElementById(id);
-    if (el && el.tagName === 'DETAILS') {
-      el.open = true;
-      setTimeout(function () { el.scrollIntoView({ behavior: 'smooth', block: 'start' }); }, 50);
-    }
+  function revealAlbum() {
+    const target = document.getElementById(location.hash.slice(1));
+    const album = target && target.closest('details.loc');
+    if (!album) return;
+    album.open = true;
+    target.scrollIntoView({ block: 'start' });
   }
-  window.addEventListener('hashchange', openFromHash);
-  document.addEventListener('DOMContentLoaded', openFromHash);
+  window.addEventListener('hashchange', revealAlbum);
+  document.addEventListener('click', function (event) {
+    const link = event.target.closest('a[href]');
+    if (link && link.hash && link.href === location.href) revealAlbum();
+  });
+  revealAlbum();
 })();
