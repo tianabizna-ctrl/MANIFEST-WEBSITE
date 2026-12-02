@@ -25,16 +25,35 @@
 </head>
 <body>
 
+<a class="skip-link" href="#main-content">Skip to content</a>
 <header class="site-header">
   <div class="wrap nav-row">
-    <a class="brand" href="index.html"><img src="assets/img/logo.png" alt="MANIFEST Organisation Madagascar"></a>
-    <input type="checkbox" id="nav-toggle" class="nav-toggle" aria-label="Open menu">
-    <label for="nav-toggle" class="burger" aria-hidden="true"><span></span></label>
-    <nav class="main-nav"><a href="index.html">Home</a><a href="about.html">About</a><a href="programmes.html">Programmes</a><div class="nav-group"><button type="button" class="nav-parent" aria-haspopup="true">Ministries <span class="chev" aria-hidden="true"></span></button><div class="nav-sub"><div class="nav-box"><a href="index.html#loc-mahambo">MANIFEST Mahambo</a><a href="index.html#loc-antananarivo">MANIFEST Antananarivo</a><a href="index.html#loc-belobaka">MANIFEST Belobaka</a><a href="nid-de-lespoir.html" class="active">Nid de l’Espoir</a></div></div></div><a href="events.html">Events</a><a href="gallery.html">Gallery</a></nav>
+    <a class="brand" href="index.html" aria-label="MANIFEST Madagascar home">
+      <img src="assets/img/logo.png" alt="">
+      <span class="brand-name">MANIFEST<small>Madagascar</small></span>
+    </a>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav">Menu</button>
+    <nav class="main-nav" id="primary-nav" aria-label="Main navigation">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="programmes.html">Programmes</a>
+      <details class="nav-group">
+        <summary class="nav-parent">Ministries <span class="chev" aria-hidden="true"></span></summary>
+        <div class="nav-sub nav-box">
+          <a href="index.html#loc-mahambo">MANIFEST Mahambo</a>
+          <a href="index.html#loc-antananarivo">MANIFEST Antananarivo</a>
+          <a href="index.html#loc-belobaka">MANIFEST Belobaka</a>
+          <a href="nid-de-lespoir.html" class="active" aria-current="page">Nid de l’Espoir</a>
+        </div>
+      </details>
+      <a href="events.html">Events</a>
+      <a href="gallery.html">Gallery</a>
+      <a href="get-involved.html">Get involved</a>
+    </nav>
     <a class="btn btn-gold nav-cta" href="get-involved.html#donate">Donate</a>
   </div>
 </header>
-<main>
+<main id="main-content" tabindex="-1">
 
 <section class="hero" style="background-image:url('assets/img/photos/nid-hero.jpg');min-height:460px">
   <div class="wrap hero-inner">
@@ -196,10 +215,10 @@
 
 <footer class="site-footer">
   <div class="wrap foot-top">
-    <div class="newsletter">
-      <h3>Get our newsletter</h3>
-      <p>Stories from our classes, graduations and communities in Madagascar.</p>
-      <a class="btn btn-gold" href="get-involved.html#contact">Subscribe</a>
+    <div>
+      <h3>Community stories</h3>
+      <p>Meet the learners and teams behind our classes and graduations.</p>
+      <a class="btn btn-gold" href="events.html">Explore our stories</a>
     </div>
     <div class="next-step">
       <h3>Ready to take the next step?</h3>
@@ -225,8 +244,8 @@
     </div>
     <div>
       <h4>Support</h4>
-      <a href="get-involved.html">Pray and give</a>
-      <a href="get-involved.html">Volunteer</a>
+      <a href="get-involved.html#donate">Give to MANIFEST</a>
+      <a href="get-involved.html#contact">Volunteer</a>
       <a href="get-involved.html#contact">Contact</a>
     </div>
   </div>
