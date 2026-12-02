@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://tianabizna-ctrl.github.io/MANIFEST-WEBSITE/sitemap.xml
