@@ -1,0 +1,30 @@
+name: Validate site
+
+on:
+  push:
+    branches: [arena/4b06ae37-manifest-website]
+  pull_request:
+    branches: [arena/4b06ae37-manifest-website]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: validate-site-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  responsive-images:
+    name: Responsive image markup
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd # v6.0.2
+      - name: Install Pillow
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y python3-pil
+      - name: Verify variants and markup
+        run: /usr/bin/python3 tools/build-responsive-images.py --check

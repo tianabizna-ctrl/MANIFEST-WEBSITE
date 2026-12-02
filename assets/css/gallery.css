@@ -56,7 +56,7 @@
 .journal-feature:hover img, .album-cover:hover img { transform: scale(1.035); }
 .album-library { padding-block: clamp(40px, 6vw, 80px); border-top: 1px solid var(--journal-line); background: var(--paper); }
 .library-heading { margin-bottom: 22px; }
-.library-heading h2, .album-intro h1 { margin: 0; font-size: clamp(2.35rem, 4.5vw, 4.6rem); line-height: 1.06; }
+.library-heading h2, .album-intro h2 { margin: 0; font-size: clamp(2.35rem, 4.5vw, 4.6rem); line-height: 1.06; }
 .library-heading p, .album-result, .photo-series > header span { margin: 0; color: var(--journal-muted); font-size: .92rem; }
 .album-filters { display: flex; align-items: center; flex-wrap: wrap; gap: 8px; margin-bottom: 26px; }
 .album-filters[hidden] { display: none; }
@@ -82,7 +82,7 @@
 }
 .journal-album { padding-block: 24px clamp(40px, 6vw, 76px); }
 .album-intro { margin-top: 14px; padding-block: clamp(24px, 4vw, 50px); border-top: 1px solid var(--journal-ink); }
-.album-intro h1 { max-width: 25ch; margin-bottom: 16px; }
+.album-intro h2 { max-width: 25ch; margin-bottom: 16px; }
 .series-index { display: flex; flex-wrap: wrap; gap: 6px 18px; border-block: 1px solid var(--journal-line); padding: 8px 0; }
 .series-index a { display: inline-flex; align-items: center; min-height: 44px; color: var(--journal-ink); text-underline-offset: 3px; }
 .photo-series { margin-top: clamp(28px, 4vw, 48px); }
