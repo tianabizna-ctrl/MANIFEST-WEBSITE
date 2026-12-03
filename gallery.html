@@ -56,42 +56,56 @@
 </header>
 <main id="main-content" tabindex="-1">
   <div class="journal-front">
-    <section class="journal-masthead wrap" aria-labelledby="gallery-title">
-      <div class="journal-imprint"><span>MANIFEST <b>/</b> Photo journal</span><span>2018 — 2026</span></div>
-      <div class="journal-intro">
-        <h1 id="gallery-title">Madagascar <em>in focus.</em></h1>
-        <div><p>Step into our classrooms, onto the football pitch and into the crowd on graduation day. These are the people and places behind MANIFEST.</p>
-          <a class="journal-link" href="#albums">Browse all 14 albums <span aria-hidden="true">↓</span></a>
-        </div>
-      </div>
+    <section class="journal-masthead" aria-labelledby="gallery-title">
       <nav class="journal-features" aria-label="Featured photo stories">
-        <a class="journal-feature" href="#g-graduations">
-          <picture class="responsive-photo"><source type="image/webp" srcset="assets/img/responsive/grad_literacy-04-320.webp 320w, assets/img/responsive/grad_literacy-04-480.webp 480w, assets/img/responsive/grad_literacy-04-768.webp 768w, assets/img/responsive/grad_literacy-04-1125.webp 1125w" sizes="(max-width: 620px) calc(100vw - 36px), min(43vw, 494px)"><img src="assets/img/photos/grad_literacy-04.jpg" alt="" fetchpriority="high" width="1125" height="2000"></picture>
-          <span class="feature-caption"><small>Literacy &amp; achievement</small><strong>A day to graduate</strong></span>
-          <span class="feature-arrow" aria-hidden="true">↗</span>
-        </a>
+        <div class="featured-story">
+          <div class="journal-hero-image">
+          <picture class="responsive-photo"><source type="image/webp" srcset="assets/img/responsive/grad_literacy-04-320.webp 320w, assets/img/responsive/grad_literacy-04-480.webp 480w, assets/img/responsive/grad_literacy-04-768.webp 768w, assets/img/responsive/grad_literacy-04-1125.webp 1125w" sizes="100vw"><img src="assets/img/photos/grad_literacy-04.jpg" alt="" fetchpriority="high" width="1125" height="2000"></picture>
+          </div>
+          <div class="wrap journal-intro">
+            <p class="journal-label">MANIFEST / Photo journal</p>
+            <h1 id="gallery-title">Madagascar<br>in focus.</h1>
+            <p class="journal-summary">In the classroom, on the football pitch and at graduation: the people and places behind MANIFEST.</p>
+            <div class="journal-actions">
+              <a class="journal-primary" href="#albums">Browse all 14 albums <span aria-hidden="true">↓</span></a>
+              <a class="journal-story-link" href="#g-graduations">A day to graduate <span aria-hidden="true">↗</span></a>
+            </div>
+          </div>
+        </div>
+        <div class="wrap journal-highlights">
         <a class="journal-feature" href="#g-life-skills">
-          <picture class="responsive-photo"><source type="image/webp" srcset="assets/img/responsive/mahambo-pastry-03-320.webp 320w, assets/img/responsive/mahambo-pastry-03-480.webp 480w, assets/img/responsive/mahambo-pastry-03-768.webp 768w" sizes="auto, (max-width: 620px) calc(50vw - 22px), min(30vw, 340px)"><img src="assets/img/photos/mahambo-pastry-03.jpg" alt="" loading="lazy" width="1600" height="720"></picture>
+          <picture class="responsive-photo"><source type="image/webp" srcset="assets/img/responsive/mahambo-pastry-03-320.webp 320w, assets/img/responsive/mahambo-pastry-03-480.webp 480w, assets/img/responsive/mahambo-pastry-03-768.webp 768w" sizes="auto, (max-width: 800px) calc(50vw - 24px), min(calc(50vw - 40px), 580px)"><img src="assets/img/photos/mahambo-pastry-03.jpg" alt="" loading="lazy" width="1600" height="720"></picture>
           <span class="feature-caption"><small>Life skills · Mahambo</small><strong>Learning by hand</strong></span>
           <span class="feature-arrow" aria-hidden="true">↗</span>
         </a>
         <a class="journal-feature" href="#g-mahambo-football">
-          <picture class="responsive-photo"><source type="image/webp" srcset="assets/img/responsive/mahambo_football-04-320.webp 320w, assets/img/responsive/mahambo_football-04-480.webp 480w, assets/img/responsive/mahambo_football-04-768.webp 768w" sizes="auto, (max-width: 620px) calc(50vw - 22px), min(30vw, 340px)"><img src="assets/img/photos/mahambo_football-04.jpg" alt="" loading="lazy" width="1200" height="900"></picture>
+          <picture class="responsive-photo"><source type="image/webp" srcset="assets/img/responsive/mahambo_football-04-320.webp 320w, assets/img/responsive/mahambo_football-04-480.webp 480w, assets/img/responsive/mahambo_football-04-768.webp 768w" sizes="auto, (max-width: 800px) calc(50vw - 24px), min(calc(50vw - 40px), 580px)"><img src="assets/img/photos/mahambo_football-04.jpg" alt="" loading="lazy" width="1200" height="900"></picture>
           <span class="feature-caption"><small>Football · Mahambo</small><strong>On the pitch</strong></span>
           <span class="feature-arrow" aria-hidden="true">↗</span>
         </a>
+        </div>
       </nav>
     </section>
     <section class="album-library" id="albums" tabindex="-1" aria-labelledby="album-heading">
       <div class="wrap">
         <p class="journal-label">The collection</p>
-        <div class="library-heading"><h2 id="album-heading">Browse the albums</h2><p>174 photographs</p></div>
-        <div class="album-filters" role="group" aria-label="Filter albums by subject" hidden>
+        <div class="library-heading"><h2 id="album-heading">Explore the albums</h2><p>14 albums <span aria-hidden="true">/</span> 174 photographs</p></div>
+        <div class="album-tools" hidden>
+          <label class="album-search" for="album-search">
+            <span>Search albums</span>
+            <input id="album-search" type="search" placeholder="e.g. Mahambo" autocomplete="off">
+          </label>
+          <div class="album-filters" role="group" aria-label="Filter albums by subject">
           <button type="button" aria-pressed="true" data-topic="all">All albums</button>
           <button type="button" aria-pressed="false" data-topic="Learning">Learning</button>
           <button type="button" aria-pressed="false" data-topic="Faith &amp; service">Faith &amp; service</button>
           <button type="button" aria-pressed="false" data-topic="Community life">Community life</button>
-          <span class="album-result" role="status">14 albums</span>
+          </div>
+          <p class="album-result" role="status">14 albums</p>
+        </div>
+        <div class="album-empty" hidden>
+          <p>No albums match your search.</p>
+          <button type="button">Clear search and filters</button>
         </div>
         <ul class="album-shelf">
         <li data-topic="Learning">
@@ -201,7 +215,7 @@
         <a href="#g-smf-series-7">Former students visiting Mandrosoarivo</a>
       </nav>
       <section class="photo-series" id="g-smf-series-1" tabindex="-1">
-        <header><h2>SMF 2026 in Tanambazaha, Mahambo</h2><span>55 photos</span></header>
+        <header><h3>SMF 2026 in Tanambazaha, Mahambo</h3><span>55 photos</span></header>
         <div class="grid">
           <figure class="ph"><a href="assets/img/photos/smf2026-04.jpg" data-lb aria-label="SMF 2026 in Tanambazaha, Mahambo, photo 1 of 55"><picture class="responsive-photo"><source type="image/webp" srcset="assets/img/responsive/smf2026-04-320.webp 320w, assets/img/responsive/smf2026-04-480.webp 480w, assets/img/responsive/smf2026-04-720.webp 720w" sizes="auto, (max-width: 800px) calc(50vw - 30px), min(33vw, 384px)"><img src="assets/img/photos/smf2026-04.jpg" alt="SMF 2026 in Tanambazaha, Mahambo" loading="lazy" width="720" height="1600"></picture></a></figure>
           <figure class="ph"><a href="assets/img/photos/smf2026-05.jpg" data-lb aria-label="SMF 2026 in Tanambazaha, Mahambo, photo 2 of 55"><picture class="responsive-photo"><source type="image/webp" srcset="assets/img/responsive/smf2026-05-320.webp 320w, assets/img/responsive/smf2026-05-480.webp 480w, assets/img/responsive/smf2026-05-768.webp 768w" sizes="auto, (max-width: 800px) calc(50vw - 30px), min(33vw, 384px)"><img src="assets/img/photos/smf2026-05.jpg" alt="SMF 2026 in Tanambazaha, Mahambo" loading="lazy" width="1200" height="540"></picture></a></figure>
@@ -261,13 +275,13 @@
         </div>
       </section>
       <section class="photo-series" id="g-smf-series-2" tabindex="-1">
-        <header><h2>SMF classes in Belobaka</h2><span>1 photo</span></header>
+        <header><h3>SMF classes in Belobaka</h3><span>1 photo</span></header>
         <div class="grid">
           <figure class="ph"><a href="assets/img/photos/smf_belobaka-04.jpg" data-lb aria-label="SMF classes in Belobaka, photo 1 of 1"><picture class="responsive-photo"><source type="image/webp" srcset="assets/img/responsive/smf_belobaka-04-320.webp 320w, assets/img/responsive/smf_belobaka-04-480.webp 480w, assets/img/responsive/smf_belobaka-04-768.webp 768w" sizes="auto, (max-width: 800px) calc(50vw - 30px), min(33vw, 384px)"><img src="assets/img/photos/smf_belobaka-04.jpg" alt="SMF classes in Belobaka" loading="lazy" width="1200" height="675"></picture></a></figure>
         </div>
       </section>
       <section class="photo-series" id="g-smf-series-3" tabindex="-1">
-        <header><h2>SMF classes in Mandrosoarivo</h2><span>3 photos</span></header>
+        <header><h3>SMF classes in Mandrosoarivo</h3><span>3 photos</span></header>
         <div class="grid">
           <figure class="ph"><a href="assets/img/photos/smf_mandro-02.jpg" data-lb aria-label="SMF classes in Mandrosoarivo, photo 1 of 3"><picture class="responsive-photo"><source type="image/webp" srcset="assets/img/responsive/smf_mandro-02-320.webp 320w, assets/img/responsive/smf_mandro-02-480.webp 480w, assets/img/responsive/smf_mandro-02-768.webp 768w" sizes="auto, (max-width: 800px) calc(50vw - 30px), min(33vw, 384px)"><img src="assets/img/photos/smf_mandro-02.jpg" alt="SMF classes in Mandrosoarivo" loading="lazy" width="1200" height="676"></picture></a></figure>
           <figure class="ph"><a href="assets/img/photos/smf_mandro-04.jpg" data-lb aria-label="SMF classes in Mandrosoarivo, photo 2 of 3"><picture class="responsive-photo"><source type="image/webp" srcset="assets/img/responsive/smf_mandro-04-320.webp 320w, assets/img/responsive/smf_mandro-04-480.webp 480w, assets/img/responsive/smf_mandro-04-768.webp 768w" sizes="auto, (max-width: 800px) calc(50vw - 30px), min(33vw, 384px)"><img src="assets/img/photos/smf_mandro-04.jpg" alt="SMF classes in Mandrosoarivo" loading="lazy" width="1000" height="750"></picture></a></figure>
@@ -275,7 +289,7 @@
         </div>
       </section>
       <section class="photo-series" id="g-smf-series-4" tabindex="-1">
-        <header><h2>SMF literacy class in Mahambo</h2><span>3 photos</span></header>
+        <header><h3>SMF literacy class in Mahambo</h3><span>3 photos</span></header>
         <div class="grid">
           <figure class="ph"><a href="assets/img/photos/smf_mahambo_lit-02.jpg" data-lb aria-label="SMF literacy class in Mahambo, photo 1 of 3"><picture class="responsive-photo"><source type="image/webp" srcset="assets/img/responsive/smf_mahambo_lit-02-320.webp 320w, assets/img/responsive/smf_mahambo_lit-02-480.webp 480w, assets/img/responsive/smf_mahambo_lit-02-768.webp 768w" sizes="auto, (max-width: 800px) calc(50vw - 30px), min(33vw, 384px)"><img src="assets/img/photos/smf_mahambo_lit-02.jpg" alt="SMF literacy class in Mahambo" loading="lazy" width="1200" height="675"></picture></a></figure>
           <figure class="ph"><a href="assets/img/photos/smf_mahambo_lit-03.jpg" data-lb aria-label="SMF literacy class in Mahambo, photo 2 of 3"><picture class="responsive-photo"><source type="image/webp" srcset="assets/img/responsive/smf_mahambo_lit-03-320.webp 320w, assets/img/responsive/smf_mahambo_lit-03-480.webp 480w, assets/img/responsive/smf_mahambo_lit-03-768.webp 768w" sizes="auto, (max-width: 800px) calc(50vw - 30px), min(33vw, 384px)"><img src="assets/img/photos/smf_mahambo_lit-03.jpg" alt="SMF literacy class in Mahambo" loading="lazy" width="1200" height="675"></picture></a></figure>
@@ -283,7 +297,7 @@
         </div>
       </section>
       <section class="photo-series" id="g-smf-series-5" tabindex="-1">
-        <header><h2>Teaching trips and literacy class in Andekaleka</h2><span>9 photos</span></header>
+        <header><h3>Teaching trips and literacy class in Andekaleka</h3><span>9 photos</span></header>
         <div class="grid">
           <figure class="ph"><a href="assets/img/photos/andekaleka-02.jpg" data-lb aria-label="Teaching trips and literacy class in Andekaleka, photo 1 of 9"><picture class="responsive-photo"><source type="image/webp" srcset="assets/img/responsive/andekaleka-02-320.webp 320w, assets/img/responsive/andekaleka-02-480.webp 480w, assets/img/responsive/andekaleka-02-768.webp 768w" sizes="auto, (max-width: 800px) calc(50vw - 30px), min(33vw, 384px)"><img src="assets/img/photos/andekaleka-02.jpg" alt="Teaching trips and literacy class in Andekaleka" loading="lazy" width="1200" height="675"></picture></a></figure>
           <figure class="ph"><a href="assets/img/photos/andekaleka-03.jpg" data-lb aria-label="Teaching trips and literacy class in Andekaleka, photo 2 of 9"><picture class="responsive-photo"><source type="image/webp" srcset="assets/img/responsive/andekaleka-03-320.webp 320w, assets/img/responsive/andekaleka-03-480.webp 480w, assets/img/responsive/andekaleka-03-768.webp 768w" sizes="auto, (max-width: 800px) calc(50vw - 30px), min(33vw, 384px)"><img src="assets/img/photos/andekaleka-03.jpg" alt="Teaching trips and literacy class in Andekaleka" loading="lazy" width="1200" height="675"></picture></a></figure>
@@ -297,14 +311,14 @@
         </div>
       </section>
       <section class="photo-series" id="g-smf-series-6" tabindex="-1">
-        <header><h2>Sekoly Mizara Fiainana (SMF)</h2><span>2 photos</span></header>
+        <header><h3>Sekoly Mizara Fiainana (SMF)</h3><span>2 photos</span></header>
         <div class="grid">
           <figure class="ph"><a href="assets/img/photos/sekoly-01.jpg" data-lb aria-label="Sekoly Mizara Fiainana (SMF), photo 1 of 2"><picture class="responsive-photo"><source type="image/webp" srcset="assets/img/responsive/sekoly-01-320.webp 320w, assets/img/responsive/sekoly-01-480.webp 480w, assets/img/responsive/sekoly-01-768.webp 768w" sizes="auto, (max-width: 800px) calc(50vw - 30px), min(33vw, 384px)"><img src="assets/img/photos/sekoly-01.jpg" alt="Sekoly Mizara Fiainana (SMF)" loading="lazy" width="1200" height="675"></picture></a></figure>
           <figure class="ph"><a href="assets/img/photos/sekoly-02.jpg" data-lb aria-label="Sekoly Mizara Fiainana (SMF), photo 2 of 2"><picture class="responsive-photo"><source type="image/webp" srcset="assets/img/responsive/sekoly-02-320.webp 320w, assets/img/responsive/sekoly-02-480.webp 480w, assets/img/responsive/sekoly-02-768.webp 768w" sizes="auto, (max-width: 800px) calc(50vw - 30px), min(33vw, 384px)"><img src="assets/img/photos/sekoly-02.jpg" alt="Sekoly Mizara Fiainana (SMF)" loading="lazy" width="1200" height="798"></picture></a></figure>
         </div>
       </section>
       <section class="photo-series" id="g-smf-series-7" tabindex="-1">
-        <header><h2>Former students visiting Mandrosoarivo</h2><span>1 photo</span></header>
+        <header><h3>Former students visiting Mandrosoarivo</h3><span>1 photo</span></header>
         <div class="grid">
           <figure class="ph"><a href="assets/img/photos/visiting-01.jpg" data-lb aria-label="Former students visiting Mandrosoarivo, photo 1 of 1"><picture class="responsive-photo"><source type="image/webp" srcset="assets/img/responsive/visiting-01-320.webp 320w, assets/img/responsive/visiting-01-480.webp 480w, assets/img/responsive/visiting-01-768.webp 768w" sizes="auto, (max-width: 800px) calc(50vw - 30px), min(33vw, 384px)"><img src="assets/img/photos/visiting-01.jpg" alt="Former students visiting Mandrosoarivo" loading="lazy" width="1200" height="540"></picture></a></figure>
         </div>
@@ -330,14 +344,14 @@
         <a href="#g-english-series-3">MANIFEST ENGLISH BELOBAKA</a>
       </nav>
       <section class="photo-series" id="g-english-series-1" tabindex="-1">
-        <header><h2>English class at Campus Mitsinjo</h2><span>2 photos</span></header>
+        <header><h3>English class at Campus Mitsinjo</h3><span>2 photos</span></header>
         <div class="grid">
           <figure class="ph"><a href="assets/img/photos/camp_english-02.jpg" data-lb aria-label="English class at Campus Mitsinjo, photo 1 of 2"><picture class="responsive-photo"><source type="image/webp" srcset="assets/img/responsive/camp_english-02-320.webp 320w, assets/img/responsive/camp_english-02-480.webp 480w, assets/img/responsive/camp_english-02-768.webp 768w" sizes="auto, (max-width: 800px) calc(50vw - 30px), min(33vw, 384px)"><img src="assets/img/photos/camp_english-02.jpg" alt="English class at Campus Mitsinjo" loading="lazy" width="960" height="1280"></picture></a></figure>
           <figure class="ph"><a href="assets/img/photos/camp_english-04.jpg" data-lb aria-label="English class at Campus Mitsinjo, photo 2 of 2"><picture class="responsive-photo"><source type="image/webp" srcset="assets/img/responsive/camp_english-04-320.webp 320w, assets/img/responsive/camp_english-04-480.webp 480w, assets/img/responsive/camp_english-04-768.webp 768w" sizes="auto, (max-width: 800px) calc(50vw - 30px), min(33vw, 384px)"><img src="assets/img/photos/camp_english-04.jpg" alt="English class at Campus Mitsinjo" loading="lazy" width="1200" height="676"></picture></a></figure>
         </div>
       </section>
       <section class="photo-series" id="g-english-series-2" tabindex="-1">
-        <header><h2>English with Kintan</h2><span>3 photos</span></header>
+        <header><h3>English with Kintan</h3><span>3 photos</span></header>
         <div class="grid">
           <figure class="ph"><a href="assets/img/photos/kintan-01.jpg" data-lb aria-label="English with Kintan, photo 1 of 3"><picture class="responsive-photo"><source type="image/webp" srcset="assets/img/responsive/kintan-01-320.webp 320w, assets/img/responsive/kintan-01-480.webp 480w, assets/img/responsive/kintan-01-540.webp 540w" sizes="auto, (max-width: 800px) calc(50vw - 30px), min(33vw, 384px)"><img src="assets/img/photos/kintan-01.jpg" alt="English with Kintan" loading="lazy" width="540" height="960"></picture></a></figure>
           <figure class="ph"><a href="assets/img/photos/kintan-02.jpg" data-lb aria-label="English with Kintan, photo 2 of 3"><picture class="responsive-photo"><source type="image/webp" srcset="assets/img/responsive/kintan-02-320.webp 320w, assets/img/responsive/kintan-02-480.webp 480w, assets/img/responsive/kintan-02-768.webp 768w" sizes="auto, (max-width: 800px) calc(50vw - 30px), min(33vw, 384px)"><img src="assets/img/photos/kintan-02.jpg" alt="English with Kintan" loading="lazy" width="960" height="540"></picture></a></figure>
@@ -345,7 +359,7 @@
         </div>
       </section>
       <section class="photo-series" id="g-english-series-3" tabindex="-1">
-        <header><h2>MANIFEST ENGLISH BELOBAKA</h2><span>9 photos</span></header>
+        <header><h3>MANIFEST ENGLISH BELOBAKA</h3><span>9 photos</span></header>
         <div class="grid">
           <figure class="ph"><a href="assets/img/photos/eng_bel_2018-01.jpg" data-lb aria-label="MANIFEST ENGLISH BELOBAKA, photo 1 of 9"><picture class="responsive-photo"><source type="image/webp" srcset="assets/img/responsive/eng_bel_2018-01-320.webp 320w, assets/img/responsive/eng_bel_2018-01-480.webp 480w, assets/img/responsive/eng_bel_2018-01-768.webp 768w" sizes="auto, (max-width: 800px) calc(50vw - 30px), min(33vw, 384px)"><img src="assets/img/photos/eng_bel_2018-01.jpg" alt="MANIFEST ENGLISH BELOBAKA" loading="lazy" width="1200" height="900"></picture></a></figure>
           <figure class="ph"><a href="assets/img/photos/eng_bel_2018-02.jpg" data-lb aria-label="MANIFEST ENGLISH BELOBAKA, photo 2 of 9"><picture class="responsive-photo"><source type="image/webp" srcset="assets/img/responsive/eng_bel_2018-02-320.webp 320w, assets/img/responsive/eng_bel_2018-02-480.webp 480w, assets/img/responsive/eng_bel_2018-02-768.webp 768w" sizes="auto, (max-width: 800px) calc(50vw - 30px), min(33vw, 384px)"><img src="assets/img/photos/eng_bel_2018-02.jpg" alt="MANIFEST ENGLISH BELOBAKA" loading="lazy" width="1200" height="900"></picture></a></figure>
@@ -379,21 +393,21 @@
         <a href="#g-kids-series-3">Primary school children in Mandrosoarivo</a>
       </nav>
       <section class="photo-series" id="g-kids-series-1" tabindex="-1">
-        <header><h2>Kids ministry in Belobaka</h2><span>2 photos</span></header>
+        <header><h3>Kids ministry in Belobaka</h3><span>2 photos</span></header>
         <div class="grid">
           <figure class="ph"><a href="assets/img/photos/kids_ministry_bel-02.jpg" data-lb aria-label="Kids ministry in Belobaka, photo 1 of 2"><picture class="responsive-photo"><source type="image/webp" srcset="assets/img/responsive/kids_ministry_bel-02-320.webp 320w, assets/img/responsive/kids_ministry_bel-02-480.webp 480w, assets/img/responsive/kids_ministry_bel-02-768.webp 768w" sizes="auto, (max-width: 800px) calc(50vw - 30px), min(33vw, 384px)"><img src="assets/img/photos/kids_ministry_bel-02.jpg" alt="Kids ministry in Belobaka" loading="lazy" width="1000" height="750"></picture></a></figure>
           <figure class="ph"><a href="assets/img/photos/kids_ministry_bel-03.jpg" data-lb aria-label="Kids ministry in Belobaka, photo 2 of 2"><picture class="responsive-photo"><source type="image/webp" srcset="assets/img/responsive/kids_ministry_bel-03-320.webp 320w, assets/img/responsive/kids_ministry_bel-03-480.webp 480w, assets/img/responsive/kids_ministry_bel-03-768.webp 768w" sizes="auto, (max-width: 800px) calc(50vw - 30px), min(33vw, 384px)"><img src="assets/img/photos/kids_ministry_bel-03.jpg" alt="Kids ministry in Belobaka" loading="lazy" width="1000" height="750"></picture></a></figure>
         </div>
       </section>
       <section class="photo-series" id="g-kids-series-2" tabindex="-1">
-        <header><h2>Kids ministry in Mandrosoarivo</h2><span>2 photos</span></header>
+        <header><h3>Kids ministry in Mandrosoarivo</h3><span>2 photos</span></header>
         <div class="grid">
           <figure class="ph"><a href="assets/img/photos/kids_ministry_mand-02.jpg" data-lb aria-label="Kids ministry in Mandrosoarivo, photo 1 of 2"><picture class="responsive-photo"><source type="image/webp" srcset="assets/img/responsive/kids_ministry_mand-02-320.webp 320w, assets/img/responsive/kids_ministry_mand-02-480.webp 480w, assets/img/responsive/kids_ministry_mand-02-768.webp 768w" sizes="auto, (max-width: 800px) calc(50vw - 30px), min(33vw, 384px)"><img src="assets/img/photos/kids_ministry_mand-02.jpg" alt="Kids ministry in Mandrosoarivo" loading="lazy" width="1000" height="750"></picture></a></figure>
           <figure class="ph"><a href="assets/img/photos/kids_ministry_mand-03.jpg" data-lb aria-label="Kids ministry in Mandrosoarivo, photo 2 of 2"><picture class="responsive-photo"><source type="image/webp" srcset="assets/img/responsive/kids_ministry_mand-03-320.webp 320w, assets/img/responsive/kids_ministry_mand-03-480.webp 480w, assets/img/responsive/kids_ministry_mand-03-768.webp 768w" sizes="auto, (max-width: 800px) calc(50vw - 30px), min(33vw, 384px)"><img src="assets/img/photos/kids_ministry_mand-03.jpg" alt="Kids ministry in Mandrosoarivo" loading="lazy" width="1000" height="750"></picture></a></figure>
         </div>
       </section>
       <section class="photo-series" id="g-kids-series-3" tabindex="-1">
-        <header><h2>Primary school children in Mandrosoarivo</h2><span>2 photos</span></header>
+        <header><h3>Primary school children in Mandrosoarivo</h3><span>2 photos</span></header>
         <div class="grid">
           <figure class="ph"><a href="assets/img/photos/kids_primary-02.jpg" data-lb aria-label="Primary school children in Mandrosoarivo, photo 1 of 2"><picture class="responsive-photo"><source type="image/webp" srcset="assets/img/responsive/kids_primary-02-320.webp 320w, assets/img/responsive/kids_primary-02-480.webp 480w, assets/img/responsive/kids_primary-02-768.webp 768w" sizes="auto, (max-width: 800px) calc(50vw - 30px), min(33vw, 384px)"><img src="assets/img/photos/kids_primary-02.jpg" alt="Primary school children in Mandrosoarivo" loading="lazy" width="1000" height="750"></picture></a></figure>
           <figure class="ph"><a href="assets/img/photos/kids_primary-03.jpg" data-lb aria-label="Primary school children in Mandrosoarivo, photo 2 of 2"><picture class="responsive-photo"><source type="image/webp" srcset="assets/img/responsive/kids_primary-03-320.webp 320w, assets/img/responsive/kids_primary-03-480.webp 480w, assets/img/responsive/kids_primary-03-768.webp 768w" sizes="auto, (max-width: 800px) calc(50vw - 30px), min(33vw, 384px)"><img src="assets/img/photos/kids_primary-03.jpg" alt="Primary school children in Mandrosoarivo" loading="lazy" width="1000" height="750"></picture></a></figure>
@@ -415,7 +429,7 @@
         <p>Football and basketball with young people on the sports courts in Belobaka. Sport is one of MANIFEST's focus areas.</p>
       </header>
       <section class="photo-series" id="g-sports-series-1" tabindex="-1">
-        <header><h2>Football and basketball in Belobaka</h2><span>4 photos</span></header>
+        <header><h3>Football and basketball in Belobaka</h3><span>4 photos</span></header>
         <div class="grid">
           <figure class="ph"><a href="assets/img/photos/sports-04.jpg" data-lb aria-label="Football and basketball in Belobaka, photo 1 of 4"><picture class="responsive-photo"><source type="image/webp" srcset="assets/img/responsive/sports-04-320.webp 320w, assets/img/responsive/sports-04-480.webp 480w, assets/img/responsive/sports-04-768.webp 768w" sizes="auto, (max-width: 800px) calc(50vw - 30px), min(33vw, 384px)"><img src="assets/img/photos/sports-04.jpg" alt="Football and basketball in Belobaka" loading="lazy" width="1200" height="575"></picture></a></figure>
           <figure class="ph"><a href="assets/img/photos/sports-05.jpg" data-lb aria-label="Football and basketball in Belobaka, photo 2 of 4"><picture class="responsive-photo"><source type="image/webp" srcset="assets/img/responsive/sports-05-320.webp 320w, assets/img/responsive/sports-05-480.webp 480w, assets/img/responsive/sports-05-768.webp 768w" sizes="auto, (max-width: 800px) calc(50vw - 30px), min(33vw, 384px)"><img src="assets/img/photos/sports-05.jpg" alt="Football and basketball in Belobaka" loading="lazy" width="1200" height="676"></picture></a></figure>
@@ -443,7 +457,7 @@
         <a href="#g-coding-series-2">Arduino class with Campus Mitsinjo in Mahambo</a>
       </nav>
       <section class="photo-series" id="g-coding-series-1" tabindex="-1">
-        <header><h2>Coding classes at Campus Mitsinjo</h2><span>3 photos</span></header>
+        <header><h3>Coding classes at Campus Mitsinjo</h3><span>3 photos</span></header>
         <div class="grid">
           <figure class="ph"><a href="assets/img/photos/coding-02.jpg" data-lb aria-label="Coding classes at Campus Mitsinjo, photo 1 of 3"><picture class="responsive-photo"><source type="image/webp" srcset="assets/img/responsive/coding-02-320.webp 320w, assets/img/responsive/coding-02-480.webp 480w, assets/img/responsive/coding-02-768.webp 768w" sizes="auto, (max-width: 800px) calc(50vw - 30px), min(33vw, 384px)"><img src="assets/img/photos/coding-02.jpg" alt="Coding classes at Campus Mitsinjo" loading="lazy" width="1200" height="676"></picture></a></figure>
           <figure class="ph"><a href="assets/img/photos/coding-03.jpg" data-lb aria-label="Coding classes at Campus Mitsinjo, photo 2 of 3"><picture class="responsive-photo"><source type="image/webp" srcset="assets/img/responsive/coding-03-320.webp 320w, assets/img/responsive/coding-03-480.webp 480w, assets/img/responsive/coding-03-768.webp 768w" sizes="auto, (max-width: 800px) calc(50vw - 30px), min(33vw, 384px)"><img src="assets/img/photos/coding-03.jpg" alt="Coding classes at Campus Mitsinjo" loading="lazy" width="1200" height="676"></picture></a></figure>
@@ -451,7 +465,7 @@
         </div>
       </section>
       <section class="photo-series" id="g-coding-series-2" tabindex="-1">
-        <header><h2>Arduino class with Campus Mitsinjo in Mahambo</h2><span>2 photos</span></header>
+        <header><h3>Arduino class with Campus Mitsinjo in Mahambo</h3><span>2 photos</span></header>
         <div class="grid">
           <figure class="ph"><a href="assets/img/photos/mahambo_arduino-02.jpg" data-lb aria-label="Arduino class with Campus Mitsinjo in Mahambo, photo 1 of 2"><picture class="responsive-photo"><source type="image/webp" srcset="assets/img/responsive/mahambo_arduino-02-320.webp 320w, assets/img/responsive/mahambo_arduino-02-480.webp 480w, assets/img/responsive/mahambo_arduino-02-768.webp 768w" sizes="auto, (max-width: 800px) calc(50vw - 30px), min(33vw, 384px)"><img src="assets/img/photos/mahambo_arduino-02.jpg" alt="Arduino class with Campus Mitsinjo in Mahambo" loading="lazy" width="1200" height="607"></picture></a></figure>
           <figure class="ph"><a href="assets/img/photos/mahambo_arduino-03.jpg" data-lb aria-label="Arduino class with Campus Mitsinjo in Mahambo, photo 2 of 2"><picture class="responsive-photo"><source type="image/webp" srcset="assets/img/responsive/mahambo_arduino-03-320.webp 320w, assets/img/responsive/mahambo_arduino-03-480.webp 480w, assets/img/responsive/mahambo_arduino-03-768.webp 768w" sizes="auto, (max-width: 800px) calc(50vw - 30px), min(33vw, 384px)"><img src="assets/img/photos/mahambo_arduino-03.jpg" alt="Arduino class with Campus Mitsinjo in Mahambo" loading="lazy" width="1200" height="540"></picture></a></figure>
@@ -477,14 +491,14 @@
         <a href="#g-serving-series-2">Serving with DTS Kona: high school ministry, and welcoming a DTS team in Mahambo</a>
       </nav>
       <section class="photo-series" id="g-serving-series-1" tabindex="-1">
-        <header><h2>Serving ministries: choirs and La Refuge</h2><span>2 photos</span></header>
+        <header><h3>Serving ministries: choirs and La Refuge</h3><span>2 photos</span></header>
         <div class="grid">
           <figure class="ph"><a href="assets/img/photos/serving-02.jpg" data-lb aria-label="Serving ministries: choirs and La Refuge, photo 1 of 2"><picture class="responsive-photo"><source type="image/webp" srcset="assets/img/responsive/serving-02-320.webp 320w, assets/img/responsive/serving-02-480.webp 480w, assets/img/responsive/serving-02-768.webp 768w" sizes="auto, (max-width: 800px) calc(50vw - 30px), min(33vw, 384px)"><img src="assets/img/photos/serving-02.jpg" alt="Serving ministries: choirs and La Refuge" loading="lazy" width="1200" height="676"></picture></a></figure>
           <figure class="ph"><a href="assets/img/photos/serving-04.jpg" data-lb aria-label="Serving ministries: choirs and La Refuge, photo 2 of 2"><picture class="responsive-photo"><source type="image/webp" srcset="assets/img/responsive/serving-04-320.webp 320w, assets/img/responsive/serving-04-480.webp 480w, assets/img/responsive/serving-04-768.webp 768w" sizes="auto, (max-width: 800px) calc(50vw - 30px), min(33vw, 384px)"><img src="assets/img/photos/serving-04.jpg" alt="Serving ministries: choirs and La Refuge" loading="lazy" width="1200" height="675"></picture></a></figure>
         </div>
       </section>
       <section class="photo-series" id="g-serving-series-2" tabindex="-1">
-        <header><h2>Serving with DTS Kona: high school ministry, and welcoming a DTS team in Mahambo</h2><span>1 photo</span></header>
+        <header><h3>Serving with DTS Kona: high school ministry, and welcoming a DTS team in Mahambo</h3><span>1 photo</span></header>
         <div class="grid">
           <figure class="ph"><a href="assets/img/photos/dts_kona-03.jpg" data-lb aria-label="Serving with DTS Kona: high school ministry, and welcoming a DTS team in Mahambo, photo 1 of 1"><picture class="responsive-photo"><source type="image/webp" srcset="assets/img/responsive/dts_kona-03-320.webp 320w, assets/img/responsive/dts_kona-03-480.webp 480w, assets/img/responsive/dts_kona-03-768.webp 768w" sizes="auto, (max-width: 800px) calc(50vw - 30px), min(33vw, 384px)"><img src="assets/img/photos/dts_kona-03.jpg" alt="Serving with DTS Kona: high school ministry, and welcoming a DTS team in Mahambo" loading="lazy" width="1200" height="675"></picture></a></figure>
         </div>
@@ -509,13 +523,13 @@
         <a href="#g-outreach-series-2">Bible distribution in Belobaka and Mandrosoarivo</a>
       </nav>
       <section class="photo-series" id="g-outreach-series-1" tabindex="-1">
-        <header><h2>Covid relief in Belobaka</h2><span>1 photo</span></header>
+        <header><h3>Covid relief in Belobaka</h3><span>1 photo</span></header>
         <div class="grid">
           <figure class="ph"><a href="assets/img/photos/covid-03.jpg" data-lb aria-label="Covid relief in Belobaka, photo 1 of 1"><picture class="responsive-photo"><source type="image/webp" srcset="assets/img/responsive/covid-03-320.webp 320w, assets/img/responsive/covid-03-480.webp 480w, assets/img/responsive/covid-03-768.webp 768w" sizes="auto, (max-width: 800px) calc(50vw - 30px), min(33vw, 384px)"><img src="assets/img/photos/covid-03.jpg" alt="Covid relief in Belobaka" loading="lazy" width="1200" height="799"></picture></a></figure>
         </div>
       </section>
       <section class="photo-series" id="g-outreach-series-2" tabindex="-1">
-        <header><h2>Bible distribution in Belobaka and Mandrosoarivo</h2><span>1 photo</span></header>
+        <header><h3>Bible distribution in Belobaka and Mandrosoarivo</h3><span>1 photo</span></header>
         <div class="grid">
           <figure class="ph"><a href="assets/img/photos/bible-03.jpg" data-lb aria-label="Bible distribution in Belobaka and Mandrosoarivo, photo 1 of 1"><picture class="responsive-photo"><source type="image/webp" srcset="assets/img/responsive/bible-03-320.webp 320w, assets/img/responsive/bible-03-480.webp 480w, assets/img/responsive/bible-03-768.webp 768w" sizes="auto, (max-width: 800px) calc(50vw - 30px), min(33vw, 384px)"><img src="assets/img/photos/bible-03.jpg" alt="Bible distribution in Belobaka and Mandrosoarivo" loading="lazy" width="1200" height="575"></picture></a></figure>
         </div>
@@ -542,21 +556,21 @@
         <a href="#g-graduations-series-4">Graduation with Mayor Ndrina</a>
       </nav>
       <section class="photo-series" id="g-graduations-series-1" tabindex="-1">
-        <header><h2>Literacy graduation</h2><span>2 photos</span></header>
+        <header><h3>Literacy graduation</h3><span>2 photos</span></header>
         <div class="grid">
           <figure class="ph"><a href="assets/img/photos/grad_literacy-04.jpg" data-lb aria-label="Literacy graduation, photo 1 of 2"><picture class="responsive-photo"><source type="image/webp" srcset="assets/img/responsive/grad_literacy-04-320.webp 320w, assets/img/responsive/grad_literacy-04-480.webp 480w, assets/img/responsive/grad_literacy-04-768.webp 768w" sizes="auto, (max-width: 800px) calc(50vw - 30px), min(33vw, 384px)"><img src="assets/img/photos/grad_literacy-04.jpg" alt="Literacy graduate speaking at a MANIFEST celebration" loading="lazy" width="1125" height="2000"></picture></a></figure>
           <figure class="ph"><a href="assets/img/photos/grad_literacy-02.jpg" data-lb aria-label="Literacy graduation, photo 2 of 2"><picture class="responsive-photo"><source type="image/webp" srcset="assets/img/responsive/grad_literacy-02-320.webp 320w, assets/img/responsive/grad_literacy-02-480.webp 480w, assets/img/responsive/grad_literacy-02-768.webp 768w" sizes="auto, (max-width: 800px) calc(50vw - 30px), min(33vw, 384px)"><img src="assets/img/photos/grad_literacy-02.jpg" alt="Literacy graduation" loading="lazy" width="1200" height="675"></picture></a></figure>
         </div>
       </section>
       <section class="photo-series" id="g-graduations-series-2" tabindex="-1">
-        <header><h2>SMF graduation in Mahambo and Andekaleka</h2><span>2 photos</span></header>
+        <header><h3>SMF graduation in Mahambo and Andekaleka</h3><span>2 photos</span></header>
         <div class="grid">
           <figure class="ph"><a href="assets/img/photos/grad_mahambo-01.jpg" data-lb aria-label="SMF graduation in Mahambo and Andekaleka, photo 1 of 2"><picture class="responsive-photo"><source type="image/webp" srcset="assets/img/responsive/grad_mahambo-01-320.webp 320w, assets/img/responsive/grad_mahambo-01-480.webp 480w, assets/img/responsive/grad_mahambo-01-768.webp 768w" sizes="auto, (max-width: 800px) calc(50vw - 30px), min(33vw, 384px)"><img src="assets/img/photos/grad_mahambo-01.jpg" alt="SMF graduation in Mahambo and Andekaleka" loading="lazy" width="1200" height="675"></picture></a></figure>
           <figure class="ph"><a href="assets/img/photos/grad_mahambo-02.jpg" data-lb aria-label="SMF graduation in Mahambo and Andekaleka, photo 2 of 2"><picture class="responsive-photo"><source type="image/webp" srcset="assets/img/responsive/grad_mahambo-02-320.webp 320w, assets/img/responsive/grad_mahambo-02-480.webp 480w, assets/img/responsive/grad_mahambo-02-768.webp 768w" sizes="auto, (max-width: 800px) calc(50vw - 30px), min(33vw, 384px)"><img src="assets/img/photos/grad_mahambo-02.jpg" alt="SMF graduation in Mahambo and Andekaleka" loading="lazy" width="1200" height="675"></picture></a></figure>
         </div>
       </section>
       <section class="photo-series" id="g-graduations-series-3" tabindex="-1">
-        <header><h2>Graduation in Mahambo</h2><span>4 photos</span></header>
+        <header><h3>Graduation in Mahambo</h3><span>4 photos</span></header>
         <div class="grid">
           <figure class="ph"><a href="assets/img/photos/grad_mahambo24-01.jpg" data-lb aria-label="Graduation in Mahambo, photo 1 of 4"><picture class="responsive-photo"><source type="image/webp" srcset="assets/img/responsive/grad_mahambo24-01-320.webp 320w, assets/img/responsive/grad_mahambo24-01-480.webp 480w, assets/img/responsive/grad_mahambo24-01-768.webp 768w" sizes="auto, (max-width: 800px) calc(50vw - 30px), min(33vw, 384px)"><img src="assets/img/photos/grad_mahambo24-01.jpg" alt="Graduation in Mahambo" loading="lazy" width="1200" height="1805"></picture></a></figure>
           <figure class="ph"><a href="assets/img/photos/grad_mahambo24-03.jpg" data-lb aria-label="Graduation in Mahambo, photo 2 of 4"><picture class="responsive-photo"><source type="image/webp" srcset="assets/img/responsive/grad_mahambo24-03-320.webp 320w, assets/img/responsive/grad_mahambo24-03-480.webp 480w, assets/img/responsive/grad_mahambo24-03-768.webp 768w" sizes="auto, (max-width: 800px) calc(50vw - 30px), min(33vw, 384px)"><img src="assets/img/photos/grad_mahambo24-03.jpg" alt="Graduation in Mahambo" loading="lazy" width="1200" height="675"></picture></a></figure>
@@ -565,7 +579,7 @@
         </div>
       </section>
       <section class="photo-series" id="g-graduations-series-4" tabindex="-1">
-        <header><h2>Graduation with Mayor Ndrina</h2><span>1 photo</span></header>
+        <header><h3>Graduation with Mayor Ndrina</h3><span>1 photo</span></header>
         <div class="grid">
           <figure class="ph"><a href="assets/img/photos/grad_mayor-02.jpg" data-lb aria-label="Graduation with Mayor Ndrina, photo 1 of 1"><picture class="responsive-photo"><source type="image/webp" srcset="assets/img/responsive/grad_mayor-02-320.webp 320w, assets/img/responsive/grad_mayor-02-480.webp 480w, assets/img/responsive/grad_mayor-02-768.webp 768w" sizes="auto, (max-width: 800px) calc(50vw - 30px), min(33vw, 384px)"><img src="assets/img/photos/grad_mayor-02.jpg" alt="Graduation with Mayor Ndrina" loading="lazy" width="1200" height="680"></picture></a></figure>
         </div>
@@ -586,7 +600,7 @@
         <p>Community events, Mother's Day and gatherings of the SMF teams.</p>
       </header>
       <section class="photo-series" id="g-celebrations-series-1" tabindex="-1">
-        <header><h2>Mother's Day and SMF events</h2><span>1 photo</span></header>
+        <header><h3>Mother's Day and SMF events</h3><span>1 photo</span></header>
         <div class="grid">
           <figure class="ph"><a href="assets/img/photos/smf_events-05.jpg" data-lb aria-label="Mother's Day and SMF events, photo 1 of 1"><picture class="responsive-photo"><source type="image/webp" srcset="assets/img/responsive/smf_events-05-320.webp 320w, assets/img/responsive/smf_events-05-480.webp 480w, assets/img/responsive/smf_events-05-768.webp 768w" sizes="auto, (max-width: 800px) calc(50vw - 30px), min(33vw, 384px)"><img src="assets/img/photos/smf_events-05.jpg" alt="Mother's Day and SMF events" loading="lazy" width="1000" height="750"></picture></a></figure>
         </div>
@@ -607,7 +621,7 @@
         <p>Photos from the starting and preparation of MANIFEST in Belobaka, including team devotions.</p>
       </header>
       <section class="photo-series" id="g-beginning-series-1" tabindex="-1">
-        <header><h2>The beginning of MANIFEST</h2><span>4 photos</span></header>
+        <header><h3>The beginning of MANIFEST</h3><span>4 photos</span></header>
         <div class="grid">
           <figure class="ph"><a href="assets/img/photos/beginning-05.jpg" data-lb aria-label="The beginning of MANIFEST, photo 1 of 4"><picture class="responsive-photo"><source type="image/webp" srcset="assets/img/responsive/beginning-05-320.webp 320w, assets/img/responsive/beginning-05-480.webp 480w, assets/img/responsive/beginning-05-768.webp 768w" sizes="auto, (max-width: 800px) calc(50vw - 30px), min(33vw, 384px)"><img src="assets/img/photos/beginning-05.jpg" alt="The beginning of MANIFEST" loading="lazy" width="1200" height="900"></picture></a></figure>
           <figure class="ph"><a href="assets/img/photos/beginning-06.jpg" data-lb aria-label="The beginning of MANIFEST, photo 2 of 4"><picture class="responsive-photo"><source type="image/webp" srcset="assets/img/responsive/beginning-06-320.webp 320w, assets/img/responsive/beginning-06-480.webp 480w, assets/img/responsive/beginning-06-768.webp 768w" sizes="auto, (max-width: 800px) calc(50vw - 30px), min(33vw, 384px)"><img src="assets/img/photos/beginning-06.jpg" alt="The beginning of MANIFEST" loading="lazy" width="1200" height="1600"></picture></a></figure>
@@ -631,7 +645,7 @@
         <p>Football develops teamwork, confidence, discipline and leadership.</p>
       </header>
       <section class="photo-series" id="g-mahambo-football-series-1" tabindex="-1">
-        <header><h2>Mahambo football</h2><span>5 photos</span></header>
+        <header><h3>Mahambo football</h3><span>5 photos</span></header>
         <div class="grid">
           <figure class="ph"><a href="assets/img/photos/mahambo_football-04.jpg" data-lb aria-label="Mahambo football, photo 1 of 5"><picture class="responsive-photo"><source type="image/webp" srcset="assets/img/responsive/mahambo_football-04-320.webp 320w, assets/img/responsive/mahambo_football-04-480.webp 480w, assets/img/responsive/mahambo_football-04-768.webp 768w" sizes="auto, (max-width: 800px) calc(50vw - 30px), min(33vw, 384px)"><img src="assets/img/photos/mahambo_football-04.jpg" alt="Football in Mahambo" loading="lazy" width="1200" height="900"></picture></a></figure>
           <figure class="ph"><a href="assets/img/photos/mahambo_football-05.jpg" data-lb aria-label="Mahambo football, photo 2 of 5"><picture class="responsive-photo"><source type="image/webp" srcset="assets/img/responsive/mahambo_football-05-320.webp 320w, assets/img/responsive/mahambo_football-05-480.webp 480w, assets/img/responsive/mahambo_football-05-768.webp 768w" sizes="auto, (max-width: 800px) calc(50vw - 30px), min(33vw, 384px)"><img src="assets/img/photos/mahambo_football-05.jpg" alt="Football in Mahambo" loading="lazy" width="1200" height="935"></picture></a></figure>
@@ -661,7 +675,7 @@
         <a href="#g-life-skills-series-3">Pastry activity</a>
       </nav>
       <section class="photo-series" id="g-life-skills-series-1" tabindex="-1">
-        <header><h2>Clean-water activity</h2><span>10 photos</span></header>
+        <header><h3>Clean-water activity</h3><span>10 photos</span></header>
         <div class="grid">
           <figure class="ph"><a href="assets/img/photos/mahambo-clean-water-01.jpg" data-lb aria-label="Clean-water activity, photo 1 of 10"><picture class="responsive-photo"><source type="image/webp" srcset="assets/img/responsive/mahambo-clean-water-01-320.webp 320w, assets/img/responsive/mahambo-clean-water-01-480.webp 480w, assets/img/responsive/mahambo-clean-water-01-720.webp 720w" sizes="auto, (max-width: 800px) calc(50vw - 30px), min(33vw, 384px)"><img src="assets/img/photos/mahambo-clean-water-01.jpg" alt="Clean-water activity in Mahambo" loading="lazy" width="720" height="1600"></picture></a></figure>
           <figure class="ph"><a href="assets/img/photos/mahambo-clean-water-02.jpg" data-lb aria-label="Clean-water activity, photo 2 of 10"><picture class="responsive-photo"><source type="image/webp" srcset="assets/img/responsive/mahambo-clean-water-02-320.webp 320w, assets/img/responsive/mahambo-clean-water-02-480.webp 480w, assets/img/responsive/mahambo-clean-water-02-768.webp 768w" sizes="auto, (max-width: 800px) calc(50vw - 30px), min(33vw, 384px)"><img src="assets/img/photos/mahambo-clean-water-02.jpg" alt="Clean-water activity in Mahambo" loading="lazy" width="1600" height="720"></picture></a></figure>
@@ -676,7 +690,7 @@
         </div>
       </section>
       <section class="photo-series" id="g-life-skills-series-2" tabindex="-1">
-        <header><h2>Handcrafts</h2><span>8 photos</span></header>
+        <header><h3>Handcrafts</h3><span>8 photos</span></header>
         <div class="grid">
           <figure class="ph"><a href="assets/img/photos/mahambo-handcrafts-01.jpg" data-lb aria-label="Handcrafts, photo 1 of 8"><picture class="responsive-photo"><source type="image/webp" srcset="assets/img/responsive/mahambo-handcrafts-01-320.webp 320w, assets/img/responsive/mahambo-handcrafts-01-480.webp 480w, assets/img/responsive/mahambo-handcrafts-01-720.webp 720w" sizes="auto, (max-width: 800px) calc(50vw - 30px), min(33vw, 384px)"><img src="assets/img/photos/mahambo-handcrafts-01.jpg" alt="Handcraft activity in Mahambo" loading="lazy" width="720" height="1600"></picture></a></figure>
           <figure class="ph"><a href="assets/img/photos/mahambo-handcrafts-02.jpg" data-lb aria-label="Handcrafts, photo 2 of 8"><picture class="responsive-photo"><source type="image/webp" srcset="assets/img/responsive/mahambo-handcrafts-02-320.webp 320w, assets/img/responsive/mahambo-handcrafts-02-480.webp 480w, assets/img/responsive/mahambo-handcrafts-02-768.webp 768w" sizes="auto, (max-width: 800px) calc(50vw - 30px), min(33vw, 384px)"><img src="assets/img/photos/mahambo-handcrafts-02.jpg" alt="Handcraft activity in Mahambo" loading="lazy" width="1600" height="720"></picture></a></figure>
@@ -689,7 +703,7 @@
         </div>
       </section>
       <section class="photo-series" id="g-life-skills-series-3" tabindex="-1">
-        <header><h2>Pastry activity</h2><span>26 photos</span></header>
+        <header><h3>Pastry activity</h3><span>26 photos</span></header>
         <div class="grid">
           <figure class="ph"><a href="assets/img/photos/mahambo-pastry-01.jpg" data-lb aria-label="Pastry activity, photo 1 of 26"><picture class="responsive-photo"><source type="image/webp" srcset="assets/img/responsive/mahambo-pastry-01-320.webp 320w, assets/img/responsive/mahambo-pastry-01-480.webp 480w, assets/img/responsive/mahambo-pastry-01-768.webp 768w" sizes="auto, (max-width: 800px) calc(50vw - 30px), min(33vw, 384px)"><img src="assets/img/photos/mahambo-pastry-01.jpg" alt="Pastry activity in Mahambo" loading="lazy" width="1600" height="720"></picture></a></figure>
           <figure class="ph"><a href="assets/img/photos/mahambo-pastry-02.jpg" data-lb aria-label="Pastry activity, photo 2 of 26"><picture class="responsive-photo"><source type="image/webp" srcset="assets/img/responsive/mahambo-pastry-02-320.webp 320w, assets/img/responsive/mahambo-pastry-02-480.webp 480w, assets/img/responsive/mahambo-pastry-02-768.webp 768w" sizes="auto, (max-width: 800px) calc(50vw - 30px), min(33vw, 384px)"><img src="assets/img/photos/mahambo-pastry-02.jpg" alt="Pastry activity in Mahambo" loading="lazy" width="1600" height="720"></picture></a></figure>
@@ -735,7 +749,7 @@
         <p>Young people gather around Scripture to read, reflect and grow in faith.</p>
       </header>
       <section class="photo-series" id="g-bible-reading-series-1" tabindex="-1">
-        <header><h2>Bible reading time</h2><span>1 photo</span></header>
+        <header><h3>Bible reading time</h3><span>1 photo</span></header>
         <div class="grid">
           <figure class="ph"><a href="assets/img/photos/mahambo-bible-reading-03.jpg" data-lb aria-label="Bible reading time, photo 1 of 1"><picture class="responsive-photo"><source type="image/webp" srcset="assets/img/responsive/mahambo-bible-reading-03-320.webp 320w, assets/img/responsive/mahambo-bible-reading-03-480.webp 480w, assets/img/responsive/mahambo-bible-reading-03-768.webp 768w" sizes="auto, (max-width: 800px) calc(50vw - 30px), min(33vw, 384px)"><img src="assets/img/photos/mahambo-bible-reading-03.jpg" alt="Bible reading time in Mahambo" loading="lazy" width="1600" height="720"></picture></a></figure>
         </div>
@@ -756,7 +770,7 @@
         <p>Learning, meals, care and hope for out-of-school children in Toliara.</p>
       </header>
       <section class="photo-series" id="g-nid-series-1" tabindex="-1">
-        <header><h2>Nid de l’Espoir activities</h2><span>2 photos</span></header>
+        <header><h3>Nid de l’Espoir activities</h3><span>2 photos</span></header>
         <div class="grid">
           <figure class="ph"><a href="assets/img/photos/nid-lesson-brochure.jpg" data-lb aria-label="Nid de l’Espoir activities, photo 1 of 2"><picture class="responsive-photo"><source type="image/webp" srcset="assets/img/responsive/nid-lesson-brochure-320.webp 320w, assets/img/responsive/nid-lesson-brochure-480.webp 480w, assets/img/responsive/nid-lesson-brochure-768.webp 768w" sizes="auto, (max-width: 800px) calc(50vw - 30px), min(33vw, 384px)"><img src="assets/img/photos/nid-lesson-brochure.jpg" alt="Nid de l’Espoir activities" loading="lazy" width="1000" height="462"></picture></a></figure>
           <figure class="ph"><a href="assets/img/photos/nid_whatsapp-04.jpg" data-lb aria-label="Nid de l’Espoir activities, photo 2 of 2"><picture class="responsive-photo"><source type="image/webp" srcset="assets/img/responsive/nid_whatsapp-04-320.webp 320w, assets/img/responsive/nid_whatsapp-04-480.webp 480w, assets/img/responsive/nid_whatsapp-04-768.webp 768w" sizes="auto, (max-width: 800px) calc(50vw - 30px), min(33vw, 384px)"><img src="assets/img/photos/nid_whatsapp-04.jpg" alt="Nid de l’Espoir activities" loading="lazy" width="1200" height="901"></picture></a></figure>

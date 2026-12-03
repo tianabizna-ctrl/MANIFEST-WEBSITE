@@ -23,8 +23,8 @@ VOID_TAGS = set('area base br col embed hr img input link meta param source trac
 SIZES = {
     'hero-story': '(max-width: 640px) calc(100vw - 36px), (max-width: 740px) calc(100vw - 48px), min(52vw, 620px)',
     'split': '(max-width: 640px) calc(100vw - 36px), (max-width: 900px) calc(100vw - 48px), min(48vw, 570px)',
-    'featured-story': '(max-width: 620px) calc(100vw - 36px), min(43vw, 494px)',
-    'journal-feature': '(max-width: 620px) calc(50vw - 22px), min(30vw, 340px)',
+    'featured-story': '100vw',
+    'journal-feature': '(max-width: 800px) calc(50vw - 24px), min(calc(50vw - 40px), 580px)',
     'cover-image': '(max-width: 440px) calc(100vw - 36px), (max-width: 800px) calc(50vw - 32px), min(33vw, 378px)',
     'photo-series': '(max-width: 800px) calc(50vw - 30px), min(33vw, 384px)',
     'grid': '(max-width: 380px) calc(100vw - 36px), (max-width: 640px) calc(50vw - 23px), min(33vw, 384px)',

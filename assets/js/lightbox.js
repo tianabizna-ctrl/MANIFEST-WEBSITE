@@ -32,7 +32,7 @@
     event.preventDefault();
     trigger = link;
     const series = link.closest('.photo-series');
-    viewer.querySelector('.viewer-title').textContent = series ? series.querySelector('h2').textContent : 'Community photos';
+    viewer.querySelector('.viewer-title').textContent = series ? series.querySelector('h2, h3').textContent : 'Community photos';
     const group = link.closest('.grid');
     photos = group ? Array.from(group.querySelectorAll(photoLink)) : [link];
     controls.hidden = photos.length < 2;
